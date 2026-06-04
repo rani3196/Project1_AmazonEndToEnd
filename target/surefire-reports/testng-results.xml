@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Testcase is pass]]>
+    </line>
+    <line>
+      <![CDATA[Testcase is pass]]>
+    </line>
+    <line>
+      <![CDATA[Testcase is pass]]>
+    </line>
+    <line>
+      <![CDATA[Testcase is pass]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-05-23T19:41:08 IST" name="Suite" finished-at="2026-05-23T19:42:32 IST" duration-ms="83466">
+    <groups>
+    </groups>
+    <test started-at="2026-05-23T19:41:08 IST" name="Test" finished-at="2026-05-23T19:42:32 IST" duration-ms="83466">
+      <class name="endtoEnd.Amazonproject.TestCase1_logintoamazon">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:endtoEnd.Amazonproject.TestCase1_logintoamazon@20deea7f]" started-at="2026-05-23T19:41:08 IST" name="launch" finished-at="2026-05-23T19:41:12 IST" duration-ms="3315" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="Withvalidcredentials()[pri:1, instance:endtoEnd.Amazonproject.TestCase1_logintoamazon@20deea7f]" started-at="2026-05-23T19:41:12 IST" name="Withvalidcredentials" finished-at="2026-05-23T19:41:22 IST" duration-ms="10843" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Testcase is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Withvalidcredentials -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:endtoEnd.Amazonproject.TestCase1_logintoamazon@20deea7f]" started-at="2026-05-23T19:41:23 IST" name="quit" finished-at="2026-05-23T19:41:25 IST" duration-ms="2300" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- endtoEnd.Amazonproject.TestCase1_logintoamazon -->
+      <class name="endtoEnd.Amazonproject.TestCase3_LoginandSearching">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:endtoEnd.Amazonproject.TestCase3_LoginandSearching@4a94ee4]" started-at="2026-05-23T19:41:48 IST" name="launch" finished-at="2026-05-23T19:41:50 IST" duration-ms="2143" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="Searching()[pri:3, instance:endtoEnd.Amazonproject.TestCase3_LoginandSearching@4a94ee4]" started-at="2026-05-23T19:41:50 IST" name="Searching" finished-at="2026-05-23T19:42:03 IST" duration-ms="12678" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Testcase is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Searching -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:endtoEnd.Amazonproject.TestCase3_LoginandSearching@4a94ee4]" started-at="2026-05-23T19:42:03 IST" name="quit" finished-at="2026-05-23T19:42:05 IST" duration-ms="2348" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- endtoEnd.Amazonproject.TestCase3_LoginandSearching -->
+      <class name="endtoEnd.Amazonproject.TestCase4Login_AddingToCart">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:endtoEnd.Amazonproject.TestCase4Login_AddingToCart@4cc451f2]" started-at="2026-05-23T19:42:05 IST" name="launch" finished-at="2026-05-23T19:42:07 IST" duration-ms="2098" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="Login_AddingToCart()[pri:4, instance:endtoEnd.Amazonproject.TestCase4Login_AddingToCart@4cc451f2]" started-at="2026-05-23T19:42:07 IST" name="Login_AddingToCart" finished-at="2026-05-23T19:42:29 IST" duration-ms="21669" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Testcase is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Login_AddingToCart -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:endtoEnd.Amazonproject.TestCase4Login_AddingToCart@4cc451f2]" started-at="2026-05-23T19:42:29 IST" name="quit" finished-at="2026-05-23T19:42:32 IST" duration-ms="2356" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- endtoEnd.Amazonproject.TestCase4Login_AddingToCart -->
+      <class name="endtoEnd.Amazonproject.TestCase2_LogintoAmazon_Logout">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:endtoEnd.Amazonproject.TestCase2_LogintoAmazon_Logout@7b9a4292]" started-at="2026-05-23T19:41:25 IST" name="launch" finished-at="2026-05-23T19:41:28 IST" duration-ms="2358" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="logout()[pri:2, instance:endtoEnd.Amazonproject.TestCase2_LogintoAmazon_Logout@7b9a4292]" started-at="2026-05-23T19:41:28 IST" name="logout" finished-at="2026-05-23T19:41:45 IST" duration-ms="17537" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Testcase is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:endtoEnd.Amazonproject.TestCase2_LogintoAmazon_Logout@7b9a4292]" started-at="2026-05-23T19:41:45 IST" name="quit" finished-at="2026-05-23T19:41:48 IST" duration-ms="2316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- endtoEnd.Amazonproject.TestCase2_LogintoAmazon_Logout -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
